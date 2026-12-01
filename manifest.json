@@ -1,0 +1,57 @@
+{
+  "id": "./",
+  "name": "SpendWise — Simple Money Tracker",
+  "short_name": "SpendWise",
+  "description": "The simplest, zero-friction personal spending and saving tracker. Log expenses, income, and savings jars in under 5 seconds.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#FAF9F6",
+  "theme_color": "#059669",
+  "categories": ["finance", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "I Spent Money",
+      "short_name": "Spent",
+      "description": "Log a new expense in seconds",
+      "url": "./?action=expense",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "I Got Paid",
+      "short_name": "Added",
+      "description": "Add income to Safe to Spend",
+      "url": "./?action=income",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Put in Savings",
+      "short_name": "Save",
+      "description": "Move money into a savings jar",
+      "url": "./?action=save",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
